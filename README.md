@@ -1,4 +1,3 @@
-👨‍💻 Developer Portfolio | Francisco
 🇪🇸 Sobre mí
 Desarrollador con experiencia en:
 

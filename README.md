@@ -1,16 +1,19 @@
-### Hi there 👋
+👨‍💻 Developer Portfolio | Francisco
+🇪🇸 Sobre mí
+Desarrollador con experiencia en:
 
-<!--
-**Frankmendez10/Frankmendez10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Microsoft Dynamics 365 (Plugins, Custom APIs)
+TypeScript / JavaScript
+Integraciones con APIs REST
+Python (automatización y reconocimiento de voz)
+Este repositorio contiene proyectos basados en soluciones reales, recreadas con fines demostrativos respetando la confidencialidad.
 
-Here are some ideas to get you started:
+🇺🇸 About Me
+Developer with experience in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Microsoft Dynamics 365 (Plugins, Custom APIs)
+TypeScript / JavaScript
+REST API integrations
+Python (automation and speech processing)
+This repository contains projects based on real-world solutions, recreated for demonstration purposes while respecting confidentiality.
+

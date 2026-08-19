@@ -1,12 +1,12 @@
 <div align="center">
 
-# Hola, soy Francisco 👋
+# Hi, I'm Francisco 👋
 
 ### Software Developer | Full Stack | AI
 
-Construyo aplicaciones de negocio e integraciones con C#, .NET, Microsoft Dynamics 365, TypeScript, React y Python.
+I build business applications and integrations with C#, .NET, Microsoft Dynamics 365, TypeScript, React and Python.
 
-📍 León, Guanajuato, México
+📍 León, Guanajuato, Mexico
 
 </div>
 
@@ -25,20 +25,22 @@ Construyo aplicaciones de negocio e integraciones con C#, .NET, Microsoft Dynami
 
 ---
 
-### 💼 En qué trabajo
+### 💼 What I work on
 
-- **Microsoft Dynamics 365** — plugins en C#, Custom APIs, scripting de formularios con TypeScript, integraciones con APIs REST
-- **Full Stack** — React + TypeScript en frontend, APIs REST con autenticación y bases de datos relacionales
-- **Python & IA** — automatización y aplicaciones con procesamiento de voz e IA
+- **Microsoft Dynamics 365** — C# plugins, Custom APIs, TypeScript form scripting, REST API integrations
+- **Full Stack** — React + TypeScript on the frontend, authenticated REST APIs backed by relational databases
+- **Python & AI** — automation and speech-processing / AI-related applications
 
-### 📌 Proyecto destacado
+### 📌 Featured projects
 
-**[Francisco-Developer-Portfolio](https://github.com/Frankmendez10/Francisco-Developer-Portfolio)** — portafolio técnico con ejemplos de código en Dynamics 365, full stack, Python/IA e integraciones de APIs.
+**[Francisco-Developer-Portfolio](https://github.com/Frankmendez10/Francisco-Developer-Portfolio)** — technical portfolio with code examples covering Dynamics 365, full stack development, Python/AI and API integrations.
+
+**[Pokémon Manager](https://github.com/Frankmendez10/pokemon-manager)** — full stack app (FastAPI + PostgreSQL backend, React + TypeScript frontend) with JWT authentication, PokéAPI integration and AI-based Pokémon identification using Gemini.
 
 ---
 
 <div align="center">
 
-📫 ¿Hablamos? — abre un issue en cualquiera de mis repos o conéctate conmigo en LinkedIn.
+📫 Let's talk — open an issue on any of my repos or connect with me on LinkedIn.
 
 </div>

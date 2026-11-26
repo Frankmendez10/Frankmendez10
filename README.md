@@ -36,6 +36,7 @@ I build business applications and integrations with C#, .NET, Microsoft Dynamics
 **[Francisco-Developer-Portfolio](https://github.com/Frankmendez10/Francisco-Developer-Portfolio)** — technical portfolio with code examples covering Dynamics 365, full stack development, Python/AI and API integrations.
 
 **[Pokémon Manager](https://github.com/Frankmendez10/pokemon-manager)** — full stack app (FastAPI + PostgreSQL backend, React + TypeScript frontend) with JWT authentication, PokéAPI integration and AI-based Pokémon identification using Gemini.
+
  **[ChefIA Public](https://github.com/Frankmendez10/ChefIA)**  — Asistente culinario inteligente desarrollado con React, FastAPI, RAG, TinyLlama y fine-tuning con LoRA.
 
  **[library-agent-local](https://github.com/Frankmendez10/library-agent-local)** — Public AI-powered library conversational agent using Python, FastAPI, RAG, function calling, and WhatsApp Cloud API.
